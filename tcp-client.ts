@@ -8,7 +8,6 @@ const client = createConnection({ host: "0.tcp.eu.ngrok.io", port: 27025 }, () =
 
     input.on("line", (line) => {
         client.write(line + "\n");
-        console.log("Sent: " + line);
     });
 });
 
